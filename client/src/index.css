@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colors */
+  --color-brand-lime: #C4F042;
+  --color-background: #0a0a0a;
+  --color-card: #141414;
+  --color-foreground: #ffffff;
+  
+  /* Border radius */
+  --radius-xl: 16px;
+  --radius-2xl: 24px;
+
+  /* Fonts */
+  --font-sans: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground antialiased font-sans selection:bg-brand-lime selection:text-black;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-card/60 backdrop-blur-xl border border-white/5 shadow-sm;
+  }
+}
